@@ -11,9 +11,8 @@ docker run --rm os-container-demo
 
 ## Publish automatically from GitHub
 
-Create a Docker Hub access token, then add these repository secrets under **Settings → Secrets and variables → Actions**:
+Create a Docker Hub access token with permission to push, then add this repository secret under **Settings → Secrets and variables → Actions**:
 
-- `DOCKERHUB_USERNAME`: your Docker Hub username
-- `DOCKERHUB_TOKEN`: a Docker Hub access token with permission to push
+- `DOCKERHUB_TOKEN`: your Docker Hub access token
 
-Push to the `main` branch or run **Build and publish Docker image** from the Actions tab. The image is published as `YOUR_DOCKERHUB_USERNAME/os-container-demo:latest`.
+Push to the `main` branch or run **Build and publish Docker image** from the Actions tab. The image is published as `abdo1230000/os-container-demo:latest`.
